@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+        <script src="script.js" defer></script>
+
+    <title>Conference Ticket</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="headerimg">
+            <img src="./assets/images/logo-full.svg" alt="logo">
+        </div>
+    </header>
+
+    <main>
+
+        <div class="coding">
+            <h2>
+                Your Journey to Coding
+                Conf 2026 Starts Here!
+            </h2>
+        </div>
+
+        <p class="secure">
+            Secure your spot at next
+            year's biggest coding
+            conference.
+        </p>
+
+        <div class="upload-box">
+
+            <label>Upload Avatar</label>
+
+            <input type="file" id="avatar" accept=".png,.jpg,.jpeg">
+
+            <label for="avatar" class="upload-area">
+
+                <img src="./assets/images/icon-upload.svg" alt="upload">
+
+                <p>
+                    Drag and drop or
+                    click to upload
+                </p>
+
+            </label>
+
+            <small>
+                Upload your photo
+                (JPG or PNG,
+                max size: 500KB)
+            </small>
+
+        </div>
+
+        <form class="ticket-form">
+
+            <label for="name">
+                Full Name
+            </label>
+
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label for="email">
+                Email Address
+            </label>
+
+            <input type="email" id="email" placeholder="example@email.com">
+
+            <label for="github">
+                GitHub Username
+            </label>
+
+            <input type="text" id="github" placeholder="@yourusername">
+
+            <button class="genrate" type="submit">
+
+                Generate My Ticket
+
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
